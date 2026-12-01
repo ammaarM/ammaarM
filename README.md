@@ -18,7 +18,7 @@
 
 Hey, I'm Ammaar.
 
-I'm a DevOps Platform Engineer at **CGI** in London. On a global oil & gas fuel card billing system, I'm the primary maintainer of the IaC and deployed infrastructure (alongside the solution architect) and the primary engineer for all DevOps pipelines and release optimisation. I review infrastructure changes and bring in agentic AI tooling without loosening the guardrails.
+I'm a DevOps Platform Engineer at **CGI** in London. On a global oil & gas fuel card billing system, I'm the primary maintainer of the IaC and deployed infrastructure and the primary engineer for all DevOps pipelines and release optimisation. I review infrastructure changes and bring in agentic AI tooling without loosening the guardrails.
 
 Outside work I co-founded **Sabr Labs**, where we build products like Birth Your Way and LifeVault. I also run a home lab, and ship small things like a number generator for game night.
 
